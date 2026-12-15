@@ -13,17 +13,20 @@
 <link rel="stylesheet" href="style.css">
 
 <style>
-/* Collection photos only — the homepage hero remains unchanged */
+/* Collection photos: show the complete image */
 .product-grid .product-photo {
   height: 245px;
   overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .product-grid .product-photo img {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
 }
 
@@ -31,6 +34,21 @@
   .product-grid .product-photo {
     height: 190px;
   }
+}
+
+/* Empty photo spaces in Our Nail Art */
+.nail-art-grid .empty-art-photo {
+  margin: 0;
+  aspect-ratio: 4 / 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e9eddf;
+  color: #78816c;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-align: center;
 }
 </style>
 </head>
@@ -112,6 +130,12 @@
     <p class="eyebrow">A glimpse of our work</p>
     <h2>Our Nail Art.</h2>
     <p>Real manicures and creative details from our nail work. Press-on collections will have their own photos as they are created.</p>
+  </div>
+  <div class="nail-art-grid">
+    <figure class="empty-art-photo">ADD YOUR PHOTO</figure>
+    <figure class="empty-art-photo">ADD YOUR PHOTO</figure>
+    <figure class="empty-art-photo">ADD YOUR PHOTO</figure>
+    <figure class="empty-art-photo">ADD YOUR PHOTO</figure>
   </div>
   <p class="small-print">Photos of real manicure work, shared with permission.</p>
 </section>
