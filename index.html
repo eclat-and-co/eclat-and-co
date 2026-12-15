@@ -15,14 +15,14 @@
 <link rel="stylesheet" href="style.css">
 
 <style>
-/* Collection photos */
-.product-photo {
+/* Collection photos only — the homepage hero remains unchanged */
+.product-grid .product-photo {
   height: 245px;
   overflow: hidden;
   position: relative;
 }
 
-.product-photo img {
+.product-grid .product-photo img {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -30,7 +30,7 @@
 }
 
 @media (max-width: 600px) {
-  .product-photo {
+  .product-grid .product-photo {
     height: 190px;
   }
 }
@@ -39,9 +39,7 @@
 
 <body>
 
-<div class="announcement" data-i18n="announcement">
-HANDCRAFTED WITH CARE · A LITTLE LUXURY, AT YOUR FINGERTIPS
-</div>
+<div class="announcement" data-i18n="announcement">HANDCRAFTED WITH CARE · A LITTLE LUXURY, AT YOUR FINGERTIPS</div>
 
 <header class="site-header">
   <a class="brand" href="#home" aria-label="Éclat & Co. home">
@@ -109,11 +107,9 @@ HANDCRAFTED WITH CARE · A LITTLE LUXURY, AT YOUR FINGERTIPS
       <div class="product-photo photo-rose">
         <img src="IMG_1117.jpg" alt="Petal French nail design">
       </div>
-
       <p class="eyebrow">01 · THE CLASSIC</p>
       <h3>Petal French</h3>
       <p class="product-description" data-i18n="petalDesc">A soft, timeless French finish.</p>
-
       <div class="product-bottom">
         <span data-i18n="priceOnRequest">Price on request</span>
         <a href="#custom" class="small-link" data-product="Petal French" data-i18n="askAbout">Ask about this set ↗</a>
@@ -124,11 +120,9 @@ HANDCRAFTED WITH CARE · A LITTLE LUXURY, AT YOUR FINGERTIPS
       <div class="product-photo photo-blush">
         <img src="IMG_1116.jpg" alt="Rosewater nail design">
       </div>
-
       <p class="eyebrow">02 · THE ROMANTIC</p>
       <h3>Rosewater</h3>
       <p class="product-description" data-i18n="roseDesc">Blush shades with delicate details.</p>
-
       <div class="product-bottom">
         <span data-i18n="priceOnRequest">Price on request</span>
         <a href="#custom" class="small-link" data-product="Rosewater" data-i18n="askAbout">Ask about this set ↗</a>
@@ -139,11 +133,9 @@ HANDCRAFTED WITH CARE · A LITTLE LUXURY, AT YOUR FINGERTIPS
       <div class="product-photo photo-sage">
         <img src="IMG_1115.jpg" alt="Garden Muse nail design">
       </div>
-
       <p class="eyebrow">03 · THE BOTANICAL</p>
       <h3>Garden Muse</h3>
       <p class="product-description" data-i18n="gardenDesc">Nature-inspired colour and soft elegance.</p>
-
       <div class="product-bottom">
         <span data-i18n="priceOnRequest">Price on request</span>
         <a href="#custom" class="small-link" data-product="Garden Muse" data-i18n="askAbout">Ask about this set ↗</a>
@@ -156,8 +148,17 @@ HANDCRAFTED WITH CARE · A LITTLE LUXURY, AT YOUR FINGERTIPS
 
 </section>
 
-<section class="custom-feature">
+<!-- Our Nail Art section: kept, but duplicate photos removed -->
+<section class="section nail-art-section" id="nail-art">
+  <div class="section-heading">
+    <p class="eyebrow">A glimpse of our work</p>
+    <h2>Our Nail Art.</h2>
+    <p>Real manicures and creative details from our nail work. Press-on collections will have their own photos as they are created.</p>
+  </div>
+  <p class="small-print">Photos of real manicure work, shared with permission.</p>
+</section>
 
+<section class="custom-feature">
   <div class="custom-art">
     <span>✿</span>
     <small>MADE WITH CARE</small>
@@ -169,23 +170,17 @@ HANDCRAFTED WITH CARE · A LITTLE LUXURY, AT YOUR FINGERTIPS
     <p data-i18n="customIntro">From your favourite shades to the tiniest details, let's create a set that feels completely yours.</p>
     <a class="button" href="#custom" data-i18n="customButton">Request a custom set</a>
   </div>
-
 </section>
 
 <section class="section story-section" id="story">
-
   <span class="flower-mark">✿</span>
   <p class="eyebrow" data-i18n="storyEyebrow">The heart of Éclat & Co.</p>
   <h2 data-i18n="storyQuote">“Beauty lives in the details we choose for ourselves.”</h2>
-
   <p class="story-copy" data-i18n="storyText">Éclat & Co. is a small creative nail atelier inspired by flowers, personal expression and the joy of creating something beautiful by hand. Every set begins with an idea and is made with care.</p>
-
   <p class="signature">With love, Éclat & Co.</p>
-
 </section>
 
 <section class="sizing-section" id="sizing">
-
   <div>
     <p class="eyebrow" data-i18n="sizingEyebrow">A comfortable fit</p>
     <h2 data-i18n="sizingTitle">Your perfect fit, beautifully.</h2>
@@ -199,11 +194,9 @@ HANDCRAFTED WITH CARE · A LITTLE LUXURY, AT YOUR FINGERTIPS
     </div>
     <p data-i18n="sizingCaption">Made to fit. Made to feel like you.</p>
   </div>
-
 </section>
 
 <section class="section order-section" id="custom">
-
   <div class="section-heading">
     <p class="eyebrow" data-i18n="formEyebrow">Let's create something lovely</p>
     <h2 data-i18n="formTitle">Tell us your vision.</h2>
@@ -211,7 +204,6 @@ HANDCRAFTED WITH CARE · A LITTLE LUXURY, AT YOUR FINGERTIPS
   </div>
 
   <form class="order-form" id="orderForm">
-
     <label>
       <span data-i18n="nameLabel">YOUR NAME</span>
       <input name="name" required autocomplete="name" placeholder="Your name">
@@ -270,27 +262,21 @@ HANDCRAFTED WITH CARE · A LITTLE LUXURY, AT YOUR FINGERTIPS
       <button class="button" type="submit" data-i18n="sendButton">Prepare enquiry email</button>
       <p class="form-help" id="formHelp" data-i18n="formHelp">This opens an email draft in your email app. No details are stored on this website.</p>
     </div>
-
   </form>
-
 </section>
 
 <section class="social-section">
-
   <span class="flower-mark">✿</span>
   <p class="eyebrow" data-i18n="socialEyebrow">From our little atelier</p>
   <h2 data-i18n="socialTitle">A little beauty, every day.</h2>
   <p data-i18n="socialText">Follow along for new designs, creative details and behind-the-scenes moments.</p>
   <a class="button button-outline" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a>
-
 </section>
 
 </main>
 
 <footer class="footer">
-
   <div class="footer-main">
-
     <div>
       <a class="footer-brand" href="#home">Éclat & Co. <span>✿</span></a>
       <p data-i18n="footerLine">Handcrafted with care. Made to feel like you.</p>
@@ -308,14 +294,12 @@ HANDCRAFTED WITH CARE · A LITTLE LUXURY, AT YOUR FINGERTIPS
       <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
       <a href="#custom" data-i18n="contact">Contact & enquiries</a>
     </div>
-
   </div>
 
   <div class="footer-bottom">
     <span>© <span id="year"></span> Éclat & Co.</span>
     <span data-i18n="footerNote">A little luxury, made by hand.</span>
   </div>
-
 </footer>
 
 <script src="script.js"></script>
