@@ -40,3 +40,17 @@
     display: block;
     transform: translateY(-5px);
 }
+/* Our Nail Art gallery photos */
+.nail-art-grid figure {
+    margin: 0;
+    overflow: hidden;
+    aspect-ratio: 4 / 5;
+}
+
+.nail-art-grid figure img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
