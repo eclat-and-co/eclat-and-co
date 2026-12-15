@@ -55,9 +55,11 @@
     object-position: center;
 }
 
-/* Keep Signature Edit unchanged */
+/* Keep Signature Edit at its original size */
 .hero-photo img {
     width: 100%;
-    height: auto;
+    height: 100%;
+    min-height: 400px;
     object-fit: cover;
+    display: block;
 }
