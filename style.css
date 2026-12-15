@@ -40,7 +40,7 @@
     display: block;
     transform: translateY(-5px);
 }
-/* Our Nail Art gallery photos */
+/* Our Nail Art gallery photos only */
 .nail-art-grid figure {
     margin: 0;
     overflow: hidden;
@@ -53,4 +53,11 @@
     display: block;
     object-fit: cover;
     object-position: center;
+}
+
+/* Keep Signature Edit unchanged */
+.hero-photo img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
 }
