@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -6,131 +7,318 @@
 <meta name="description" content="Éclat & Co. — handcrafted press-on nails, ready-made collections and custom sets.">
 <meta name="theme-color" content="#f8f5ec">
 <title>Éclat & Co. | The Art of Nails</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
 <link rel="stylesheet" href="style.css">
+
+<style>
+/* Collection photos */
+.product-photo {
+  height: 245px;
+  overflow: hidden;
+  position: relative;
+}
+
+.product-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 600px) {
+  .product-photo {
+    height: 190px;
+  }
+}
+</style>
 </head>
+
 <body>
-<div class="announcement" data-i18n="announcement">HANDCRAFTED WITH CARE · A LITTLE LUXURY, AT YOUR FINGERTIPS</div>
+
+<div class="announcement" data-i18n="announcement">
+HANDCRAFTED WITH CARE · A LITTLE LUXURY, AT YOUR FINGERTIPS
+</div>
+
 <header class="site-header">
   <a class="brand" href="#home" aria-label="Éclat & Co. home">
     <span class="brand-name">Éclat <i>&</i> Co.<span class="brand-flower">✿</span></span>
     <span class="brand-tag">THE ART OF NAILS</span>
   </a>
+
   <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
   <nav class="navigation">
     <a href="#collections" data-i18n="navCollections">Collections</a>
     <a href="#custom" data-i18n="navCustom">Custom orders</a>
     <a href="#story" data-i18n="navStory">Our story</a>
     <a href="#sizing" data-i18n="navSizing">Sizing guide</a>
   </nav>
+
   <div class="language-switch" aria-label="Choose language">
-    <button class="active" data-lang="en">EN</button><button data-lang="it">IT</button><button data-lang="ro">RO</button>
+    <button class="active" data-lang="en">EN</button>
+    <button data-lang="it">IT</button>
+    <button data-lang="ro">RO</button>
   </div>
 </header>
 
 <main id="home">
+
 <section class="hero">
   <div class="hero-copy">
     <p class="eyebrow" data-i18n="heroEyebrow">A botanical touch of beauty</p>
     <h1 data-i18n="heroTitle">Beauty, in full bloom.</h1>
     <p class="intro" data-i18n="heroIntro">Thoughtfully handcrafted press-on nails, inspired by the beauty of little details and the art of feeling like yourself.</p>
-    <div class="hero-actions"><a class="button" href="#collections" data-i18n="shopNow">Explore the collections</a><a class="text-link" href="#custom" data-i18n="createSet">Create your set ↗</a></div>
+
+    <div class="hero-actions">
+      <a class="button" href="#collections" data-i18n="shopNow">Explore the collections</a>
+      <a class="text-link" href="#custom" data-i18n="createSet">Create your set ↗</a>
+    </div>
+
     <p class="hero-note" data-i18n="heroNote">HANDMADE · PERSONAL · TIMELESS</p>
   </div>
+
   <div class="hero-image hero-photo">
     <img src="IMG_1114.jpg" alt="Nail art manicure by Éclat & Co.">
     <span class="image-note">THE SIGNATURE EDIT</span>
   </div>
 </section>
 
-<div class="promise-strip"><span data-i18n="promise1">HANDMADE DESIGNS</span><b>✿</b><span data-i18n="promise2">MADE TO YOUR SIZE</span><b>✿</b><span data-i18n="promise3">DESIGNED WITH CARE</span></div>
+<div class="promise-strip">
+  <span data-i18n="promise1">HANDMADE DESIGNS</span>
+  <b>✿</b>
+  <span data-i18n="promise2">MADE TO YOUR SIZE</span>
+  <b>✿</b>
+  <span data-i18n="promise3">DESIGNED WITH CARE</span>
+</div>
 
 <section class="section" id="collections">
+
   <div class="section-heading">
     <p class="eyebrow" data-i18n="collectionEyebrow">A collection of little treasures</p>
     <h2 data-i18n="collectionTitle">Find your flower.</h2>
     <p data-i18n="collectionIntro">Explore ready-made designs or ask us to create something just for you.</p>
   </div>
-  <div class="product-grid">
-    <article class="product-card">
-      <div class="product-photo photo-placeholder photo-rose"><span>01</span><strong>ADD YOUR<br>NAIL PHOTO</strong></div>
-      <img src="IMG_1117.jpg" alt="Petal French nail design">
-      <p class="eyebrow">01 · THE CLASSIC</p><h3>Petal French</h3><p class="product-description" data-i18n="petalDesc">A soft, timeless French finish.</p>
-      <div class="product-bottom"><span data-i18n="priceOnRequest">Price on request</span><a href="#custom" class="small-link" data-product="Petal French" data-i18n="askAbout">Ask about this set ↗</a></div>
-    </article>
-    <article class="product-card">
-      <div class="product-photo photo-placeholder photo-blush"><span>02</span><strong>ADD YOUR<br>NAIL PHOTO</strong></div>
-      <img src="IMG_1116.jpg" alt="Rosewater nail design">
-      <p class="eyebrow">02 · THE ROMANTIC</p><h3>Rosewater</h3><p class="product-description" data-i18n="roseDesc">Blush shades with delicate details.</p>
-      <div class="product-bottom"><span data-i18n="priceOnRequest">Price on request</span><a href="#custom" class="small-link" data-product="Rosewater" data-i18n="askAbout">Ask about this set ↗</a></div>
-    </article>
-   <article class="product-card">
-  <div class="product-photo photo-sage">
-    <img src="IMG_1115.jpg" alt="Garden Muse nail design">
-  </div>
-  <p class="eyebrow">03 · THE BOTANICAL</p>
-  <h3>Garden Muse</h3>
-  <p class="product-description" data-i18n="gardenDesc">Nature-inspired colour and soft elegance.</p>
-  <div class="product-bottom">
-    <span data-i18n="priceOnRequest">Price on request</span>
-    <a href="#custom" class="small-link" data-product="Garden Muse" data-i18n="askAbout">Ask about this set ↗</a>
-  </div>
-</article>
-  </div>
-  <p class="small-print" data-i18n="productNote">Collection names are working concepts. Product photos, availability and final prices will be added before launch.</p>
-</section>
 
-<section class="section nail-art-section" id="nail-art">
-  <div class="section-heading">
-    <p class="eyebrow">A glimpse of our work</p>
-    <h2>Our Nail Art.</h2>
-    <p>Real manicures and creative details from our nail work. Press-on collections will have their own photos as they are created.</p>
+  <div class="product-grid">
+
+    <article class="product-card">
+      <div class="product-photo photo-rose">
+        <img src="IMG_1117.jpg" alt="Petal French nail design">
+      </div>
+
+      <p class="eyebrow">01 · THE CLASSIC</p>
+      <h3>Petal French</h3>
+      <p class="product-description" data-i18n="petalDesc">A soft, timeless French finish.</p>
+
+      <div class="product-bottom">
+        <span data-i18n="priceOnRequest">Price on request</span>
+        <a href="#custom" class="small-link" data-product="Petal French" data-i18n="askAbout">Ask about this set ↗</a>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <div class="product-photo photo-blush">
+        <img src="IMG_1116.jpg" alt="Rosewater nail design">
+      </div>
+
+      <p class="eyebrow">02 · THE ROMANTIC</p>
+      <h3>Rosewater</h3>
+      <p class="product-description" data-i18n="roseDesc">Blush shades with delicate details.</p>
+
+      <div class="product-bottom">
+        <span data-i18n="priceOnRequest">Price on request</span>
+        <a href="#custom" class="small-link" data-product="Rosewater" data-i18n="askAbout">Ask about this set ↗</a>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <div class="product-photo photo-sage">
+        <img src="IMG_1115.jpg" alt="Garden Muse nail design">
+      </div>
+
+      <p class="eyebrow">03 · THE BOTANICAL</p>
+      <h3>Garden Muse</h3>
+      <p class="product-description" data-i18n="gardenDesc">Nature-inspired colour and soft elegance.</p>
+
+      <div class="product-bottom">
+        <span data-i18n="priceOnRequest">Price on request</span>
+        <a href="#custom" class="small-link" data-product="Garden Muse" data-i18n="askAbout">Ask about this set ↗</a>
+      </div>
+    </article>
+
   </div>
-  <div class="nail-art-grid">
-    <figure><img src="IMG_1114.jpg" alt="Nail art manicure, photo 1"></figure>
-    <figure><img src="IMG_1115.jpg" alt="Nail art manicure, photo 2"></figure>
-    <figure><img src="IMG_1116.jpg" alt="Nail art manicure, photo 3"></figure>
-    <figure><img src="IMG_1117.jpg" alt="Nail art manicure, photo 4"></figure>
-  </div>
-  <p class="small-print">Photos of real manicure work, shared with permission.</p>
+
+  <p class="small-print" data-i18n="productNote">Collection names are working concepts. Product photos, availability and final prices will be added before launch.</p>
+
 </section>
 
 <section class="custom-feature">
-  <div class="custom-art"><span>✿</span><small>MADE WITH CARE</small></div>
-  <div class="custom-copy"><p class="eyebrow" data-i18n="customEyebrow">A set as individual as you</p><h2 data-i18n="customTitle">Your style.<br><i>Your story.</i><br>Your little signature.</h2><p data-i18n="customIntro">From your favourite shades to the tiniest details, let's create a set that feels completely yours.</p><a class="button" href="#custom" data-i18n="customButton">Request a custom set</a></div>
+
+  <div class="custom-art">
+    <span>✿</span>
+    <small>MADE WITH CARE</small>
+  </div>
+
+  <div class="custom-copy">
+    <p class="eyebrow" data-i18n="customEyebrow">A set as individual as you</p>
+    <h2 data-i18n="customTitle">Your style.<br><i>Your story.</i><br>Your little signature.</h2>
+    <p data-i18n="customIntro">From your favourite shades to the tiniest details, let's create a set that feels completely yours.</p>
+    <a class="button" href="#custom" data-i18n="customButton">Request a custom set</a>
+  </div>
+
 </section>
 
 <section class="section story-section" id="story">
-  <span class="flower-mark">✿</span><p class="eyebrow" data-i18n="storyEyebrow">The heart of Éclat & Co.</p>
+
+  <span class="flower-mark">✿</span>
+  <p class="eyebrow" data-i18n="storyEyebrow">The heart of Éclat & Co.</p>
   <h2 data-i18n="storyQuote">“Beauty lives in the details we choose for ourselves.”</h2>
+
   <p class="story-copy" data-i18n="storyText">Éclat & Co. is a small creative nail atelier inspired by flowers, personal expression and the joy of creating something beautiful by hand. Every set begins with an idea and is made with care.</p>
+
   <p class="signature">With love, Éclat & Co.</p>
+
 </section>
 
 <section class="sizing-section" id="sizing">
-  <div><p class="eyebrow" data-i18n="sizingEyebrow">A comfortable fit</p><h2 data-i18n="sizingTitle">Your perfect fit, beautifully.</h2><p data-i18n="sizingText">The right sizing makes all the difference. Before ordering, measure each nail carefully or ask about a sizing kit. We’ll add a detailed measuring guide before the shop opens.</p><a class="text-link" href="#custom" data-i18n="sizingLink">Ask about sizing ↗</a></div>
-  <div class="sizing-card"><div class="size-shapes"><i></i><i></i><i></i><i></i><i></i></div><p data-i18n="sizingCaption">Made to fit. Made to feel like you.</p></div>
+
+  <div>
+    <p class="eyebrow" data-i18n="sizingEyebrow">A comfortable fit</p>
+    <h2 data-i18n="sizingTitle">Your perfect fit, beautifully.</h2>
+    <p data-i18n="sizingText">The right sizing makes all the difference. Before ordering, measure each nail carefully or ask about a sizing kit. We’ll add a detailed measuring guide before the shop opens.</p>
+    <a class="text-link" href="#custom" data-i18n="sizingLink">Ask about sizing ↗</a>
+  </div>
+
+  <div class="sizing-card">
+    <div class="size-shapes">
+      <i></i><i></i><i></i><i></i><i></i>
+    </div>
+    <p data-i18n="sizingCaption">Made to fit. Made to feel like you.</p>
+  </div>
+
 </section>
 
 <section class="section order-section" id="custom">
-  <div class="section-heading"><p class="eyebrow" data-i18n="formEyebrow">Let's create something lovely</p><h2 data-i18n="formTitle">Tell us your vision.</h2><p data-i18n="formIntro">Use this enquiry form to plan a custom set or ask about a ready-made design.</p></div>
+
+  <div class="section-heading">
+    <p class="eyebrow" data-i18n="formEyebrow">Let's create something lovely</p>
+    <h2 data-i18n="formTitle">Tell us your vision.</h2>
+    <p data-i18n="formIntro">Use this enquiry form to plan a custom set or ask about a ready-made design.</p>
+  </div>
+
   <form class="order-form" id="orderForm">
-    <label><span data-i18n="nameLabel">YOUR NAME</span><input name="name" required autocomplete="name" placeholder="Your name"></label>
-    <label><span data-i18n="emailLabel">EMAIL ADDRESS</span><input name="email" type="email" required autocomplete="email" placeholder="you@example.com"></label>
-    <label><span data-i18n="typeLabel">I'M INTERESTED IN</span><select name="type"><option value="Custom set">Custom set</option><option value="Ready-made set">Ready-made set</option></select></label>
-    <label><span data-i18n="shapeLabel">NAIL SHAPE</span><select name="shape"><option>Almond</option><option>Oval</option><option>Square</option><option>Coffin</option><option>Stiletto</option><option>Not sure yet</option></select></label>
-    <label><span data-i18n="lengthLabel">NAIL LENGTH</span><select name="length"><option>Short</option><option>Medium</option><option>Long</option><option>Not sure yet</option></select></label>
-    <label><span data-i18n="sizeLabel">SIZING</span><select name="sizing"><option>I know my sizes</option><option>I need a sizing kit</option><option>I need help measuring</option></select></label>
-    <label class="full"><span data-i18n="detailsLabel">TELL US ABOUT YOUR IDEA</span><textarea name="details" rows="5" placeholder="Colours, inspiration, occasion, preferred design..."></textarea></label>
-    <div class="full form-actions"><button class="button" type="submit" data-i18n="sendButton">Prepare enquiry email</button><p class="form-help" id="formHelp" data-i18n="formHelp">This opens an email draft in your email app. No details are stored on this website.</p></div>
+
+    <label>
+      <span data-i18n="nameLabel">YOUR NAME</span>
+      <input name="name" required autocomplete="name" placeholder="Your name">
+    </label>
+
+    <label>
+      <span data-i18n="emailLabel">EMAIL ADDRESS</span>
+      <input name="email" type="email" required autocomplete="email" placeholder="you@example.com">
+    </label>
+
+    <label>
+      <span data-i18n="typeLabel">I'M INTERESTED IN</span>
+      <select name="type">
+        <option value="Custom set">Custom set</option>
+        <option value="Ready-made set">Ready-made set</option>
+      </select>
+    </label>
+
+    <label>
+      <span data-i18n="shapeLabel">NAIL SHAPE</span>
+      <select name="shape">
+        <option>Almond</option>
+        <option>Oval</option>
+        <option>Square</option>
+        <option>Coffin</option>
+        <option>Stiletto</option>
+        <option>Not sure yet</option>
+      </select>
+    </label>
+
+    <label>
+      <span data-i18n="lengthLabel">NAIL LENGTH</span>
+      <select name="length">
+        <option>Short</option>
+        <option>Medium</option>
+        <option>Long</option>
+        <option>Not sure yet</option>
+      </select>
+    </label>
+
+    <label>
+      <span data-i18n="sizeLabel">SIZING</span>
+      <select name="sizing">
+        <option>I know my sizes</option>
+        <option>I need a sizing kit</option>
+        <option>I need help measuring</option>
+      </select>
+    </label>
+
+    <label class="full">
+      <span data-i18n="detailsLabel">TELL US ABOUT YOUR IDEA</span>
+      <textarea name="details" rows="5" placeholder="Colours, inspiration, occasion, preferred design..."></textarea>
+    </label>
+
+    <div class="full form-actions">
+      <button class="button" type="submit" data-i18n="sendButton">Prepare enquiry email</button>
+      <p class="form-help" id="formHelp" data-i18n="formHelp">This opens an email draft in your email app. No details are stored on this website.</p>
+    </div>
+
   </form>
+
 </section>
 
-<section class="social-section"><span class="flower-mark">✿</span><p class="eyebrow" data-i18n="socialEyebrow">From our little atelier</p><h2 data-i18n="socialTitle">A little beauty, every day.</h2><p data-i18n="socialText">Follow along for new designs, creative details and behind-the-scenes moments.</p><a class="button button-outline" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a></section>
+<section class="social-section">
+
+  <span class="flower-mark">✿</span>
+  <p class="eyebrow" data-i18n="socialEyebrow">From our little atelier</p>
+  <h2 data-i18n="socialTitle">A little beauty, every day.</h2>
+  <p data-i18n="socialText">Follow along for new designs, creative details and behind-the-scenes moments.</p>
+  <a class="button button-outline" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a>
+
+</section>
+
 </main>
 
-<footer class="footer"><div class="footer-main"><div><a class="footer-brand" href="#home">Éclat & Co. <span>✿</span></a><p data-i18n="footerLine">Handcrafted with care. Made to feel like you.</p></div><div><h4 data-i18n="footerExplore">EXPLORE</h4><a href="#collections" data-i18n="navCollections">Collections</a><a href="#custom" data-i18n="navCustom">Custom orders</a><a href="#sizing" data-i18n="navSizing">Sizing guide</a></div><div><h4 data-i18n="footerConnect">CONNECT</h4><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a><a href="#custom" data-i18n="contact">Contact & enquiries</a></div></div><div class="footer-bottom"><span>© <span id="year"></span> Éclat & Co.</span><span data-i18n="footerNote">A little luxury, made by hand.</span></div></footer>
+<footer class="footer">
+
+  <div class="footer-main">
+
+    <div>
+      <a class="footer-brand" href="#home">Éclat & Co. <span>✿</span></a>
+      <p data-i18n="footerLine">Handcrafted with care. Made to feel like you.</p>
+    </div>
+
+    <div>
+      <h4 data-i18n="footerExplore">EXPLORE</h4>
+      <a href="#collections" data-i18n="navCollections">Collections</a>
+      <a href="#custom" data-i18n="navCustom">Custom orders</a>
+      <a href="#sizing" data-i18n="navSizing">Sizing guide</a>
+    </div>
+
+    <div>
+      <h4 data-i18n="footerConnect">CONNECT</h4>
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+      <a href="#custom" data-i18n="contact">Contact & enquiries</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <span>© <span id="year"></span> Éclat & Co.</span>
+    <span data-i18n="footerNote">A little luxury, made by hand.</span>
+  </div>
+
+</footer>
+
 <script src="script.js"></script>
-</body></html>
+
+</body>
+</html>
