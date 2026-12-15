@@ -1,4 +1,4 @@
-ÈCLAT & CO. — FREE WEBSITE STARTER
+ÉCLAT & CO. — FREE WEBSITE STARTER
 
 WHAT'S INCLUDED
 - Responsive one-page website
