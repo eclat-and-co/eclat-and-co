@@ -11,3 +11,13 @@
 .nail-art-grid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
 .nail-art-grid figure:hover img{transform:scale(1.035)}
 @media(max-width:720px){.hero-photo,.hero-photo img{min-height:300px}.nail-art-grid{grid-template-columns:repeat(2,1fr);gap:12px}}
+.product-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.product-photo {
+  overflow: hidden;
+}
